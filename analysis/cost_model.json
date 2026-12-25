@@ -1,0 +1,401 @@
+{
+ "prices": {
+  "lite": {
+   "model": "gemini-3.1-flash-lite (batch)",
+   "in": 0.125,
+   "out": 0.75
+  },
+  "strong": {
+   "model": "gemini-3.8-flash (batch, price from 2027-01-01)",
+   "in": 0.75,
+   "out": 3.75
+  },
+  "strong_2026": {
+   "model": "gemini-3.8-flash (batch, until 2026-12-31)",
+   "in": 0.375,
+   "out": 1.875
+  }
+ },
+ "assumptions": {
+  "products": 5000000,
+  "fx": 1400,
+  "retry": 0.05,
+  "contingency": 0.15,
+  "instr": 500,
+  "text": 600,
+  "rep_image": 1120,
+  "detail_image": 560,
+  "n_detail": 10,
+  "detail_image_hi": 1120,
+  "n_detail_strong": 4,
+  "per_cand": 35,
+  "k1": 50,
+  "k2": 100,
+  "branch_list": 4500,
+  "evidence": 300,
+  "out1": 150,
+  "out2a": 300,
+  "out2b": 150,
+  "out3": 500,
+  "s2": 0.3,
+  "s3": 0.1,
+  "review": 0.01,
+  "audit": 5000,
+  "human": 500,
+  "gold": 20000,
+  "passes": 2,
+  "adjudicate": 0.15,
+  "gpu_hours": 200,
+  "storage": 1000000
+ },
+ "tokens": {
+  "1 lite: classify": [
+   "lite",
+   3970,
+   150
+  ],
+  "2a lite: read details, propose branches": [
+   "lite",
+   12320,
+   300
+  ],
+  "2b lite: re-select": [
+   "lite",
+   6020,
+   150
+  ],
+  "3 strong: re-select": [
+   "strong",
+   10500,
+   500
+  ]
+ },
+ "scenarios": {
+  "A": {
+   "items": {
+    "llm_stage1": 4474312.500000001,
+    "llm_stage2": 0,
+    "llm_strong": 0,
+    "gpu": 249200.0,
+    "storage_preprocess": 1000000,
+    "gold_set": 21500000.0,
+    "auto_accept_audit": 2500000,
+    "human_review": 25000000.0,
+    "contingency": 8208526.875
+   },
+   "total": 62932039.375,
+   "per_product": 12.586407875,
+   "remaining_of_100M": 37067960.625,
+   "llm_only": 4474312.500000001,
+   "unit": {
+    "1 lite: classify": 0.8948625000000001,
+    "2a lite: read details, propose branches": 2.5945500000000004,
+    "2b lite: re-select": 1.2715500000000002,
+    "3 strong: re-select": 14.332500000000001,
+    "strong doing 2a+2b directly": 25.73235
+   }
+  },
+  "B": {
+   "items": {
+    "llm_stage1": 4474312.500000001,
+    "llm_stage2": 5799150.000000001,
+    "llm_strong": 0,
+    "gpu": 249200.0,
+    "storage_preprocess": 1000000,
+    "gold_set": 21500000.0,
+    "auto_accept_audit": 2500000,
+    "human_review": 25000000.0,
+    "contingency": 9078399.375
+   },
+   "total": 69601061.875,
+   "per_product": 13.920212375,
+   "remaining_of_100M": 30398938.125,
+   "llm_only": 10273462.500000002,
+   "unit": {
+    "1 lite: classify": 0.8948625000000001,
+    "2a lite: read details, propose branches": 2.5945500000000004,
+    "2b lite: re-select": 1.2715500000000002,
+    "3 strong: re-select": 14.332500000000001,
+    "strong doing 2a+2b directly": 25.73235
+   }
+  },
+  "C": {
+   "items": {
+    "llm_stage1": 4474312.500000001,
+    "llm_stage2": 0,
+    "llm_strong": 38598525.0,
+    "gpu": 249200.0,
+    "storage_preprocess": 1000000,
+    "gold_set": 21500000.0,
+    "auto_accept_audit": 2500000,
+    "human_review": 25000000.0,
+    "contingency": 13998305.625
+   },
+   "total": 107320343.125,
+   "per_product": 21.464068625,
+   "remaining_of_100M": -7320343.125,
+   "llm_only": 43072837.5,
+   "unit": {
+    "1 lite: classify": 0.8948625000000001,
+    "2a lite: read details, propose branches": 2.5945500000000004,
+    "2b lite: re-select": 1.2715500000000002,
+    "3 strong: re-select": 14.332500000000001,
+    "strong doing 2a+2b directly": 25.73235
+   }
+  },
+  "D": {
+   "items": {
+    "llm_stage1": 4474312.500000001,
+    "llm_stage2": 5799150.000000001,
+    "llm_strong": 7166250.000000001,
+    "gpu": 249200.0,
+    "storage_preprocess": 1000000,
+    "gold_set": 21500000.0,
+    "auto_accept_audit": 2500000,
+    "human_review": 25000000.0,
+    "contingency": 10153336.875
+   },
+   "total": 77842249.375,
+   "per_product": 15.568449875,
+   "remaining_of_100M": 22157750.625,
+   "llm_only": 17439712.500000004,
+   "unit": {
+    "1 lite: classify": 0.8948625000000001,
+    "2a lite: read details, propose branches": 2.5945500000000004,
+    "2b lite: re-select": 1.2715500000000002,
+    "3 strong: re-select": 14.332500000000001,
+    "strong doing 2a+2b directly": 25.73235
+   }
+  },
+  "E": {
+   "items": {
+    "llm_stage1": 894862.5000000001,
+    "llm_stage2": 1933050.0000000002,
+    "llm_strong": 2149875.0,
+    "gpu": 249200.0,
+    "storage_preprocess": 1000000,
+    "gold_set": 21500000.0,
+    "auto_accept_audit": 2500000,
+    "human_review": 25000000.0,
+    "contingency": 8284048.125
+   },
+   "total": 63511035.625,
+   "per_product": 12.702207125,
+   "remaining_of_100M": 36488964.375,
+   "llm_only": 4977787.5,
+   "unit": {
+    "1 lite: classify": 0.8948625000000001,
+    "2a lite: read details, propose branches": 2.5945500000000004,
+    "2b lite: re-select": 1.2715500000000002,
+    "3 strong: re-select": 14.332500000000001,
+    "strong doing 2a+2b directly": 25.73235
+   }
+  }
+ },
+ "break_even": {
+  "C_low (2a+2b)": 3.8661000000000003,
+  "C_review (stage 3 re-decision)": 14.332500000000001,
+  "C_direct (strong does 2a+2b)": 25.73235,
+  "assumed_q": 0.33333333333333337,
+  "D_per_uncertain_product": 8.643600000000001,
+  "D_if_all_rereviewed": 18.198600000000003,
+  "break_even_q": 1.5256410256410255
+ },
+ "sensitivity_D": {
+  "strong share": {
+   "0.1": 77842249.375,
+   "0.2": 86083436.875,
+   "0.3": 94324624.375,
+   "0.4": 104788819.375,
+   "0.5": 115253014.375
+  },
+  "human review share": {
+   "0.001": 51967249.375,
+   "0.005": 63467249.375,
+   "0.01": 77842249.375,
+   "0.02": 106592249.375
+  },
+  "won per human judgment": {
+   "300": 55302249.375,
+   "500": 77842249.375,
+   "1000": 134192249.375
+  },
+  "image tokens x": {
+   "0.5": 74233031.875,
+   "1": 77842249.375,
+   "2": 85060684.375
+  },
+  "candidates K1 (K2 = 2 x K1)": {
+   "20": 74735955.625,
+   "50": 77842249.375,
+   "100": 83019405.625
+  },
+  "exchange rate": {
+   "1260": 75808024.4375,
+   "1400": 77842249.375,
+   "1540": 79876474.3125
+  },
+  "retry rate": {
+   "0.0": 76887217.5,
+   "0.05": 77842249.375,
+   "0.15": 79752313.125
+  },
+  "share needing stage 2 (recovery)": {
+   "0.1": 73396234.375,
+   "0.2": 75619241.875,
+   "0.3": 77842249.375,
+   "0.5": 82288264.375
+  },
+  "tokens per candidate": {
+   "25": 76363061.875,
+   "35": 77842249.375,
+   "60": 81540218.125
+  },
+  "strong model output tokens": {
+   "150": 76732858.75,
+   "500": 77842249.375,
+   "2000": 82596780.625
+  },
+  "detail images": {
+   "5": 76954736.875,
+   "10": 77842249.375,
+   "20": 79617274.375
+  },
+  "strong model price": {
+   "2026 price": 73721655.625,
+   "2027 price": 77842249.375
+  }
+ },
+ "grid_strong_x_review": {
+  "0.001": {
+   "0.05": 47846655.625,
+   "0.1": 51967249.375,
+   "0.2": 60208436.875,
+   "0.3": 68449624.375,
+   "0.4": 78913819.375,
+   "0.5": 89378014.375
+  },
+  "0.005": {
+   "0.05": 59346655.625,
+   "0.1": 63467249.375,
+   "0.2": 71708436.875,
+   "0.3": 79949624.375,
+   "0.4": 90413819.375,
+   "0.5": 100878014.375
+  },
+  "0.01": {
+   "0.05": 73721655.625,
+   "0.1": 77842249.375,
+   "0.2": 86083436.875,
+   "0.3": 94324624.375,
+   "0.4": 104788819.375,
+   "0.5": 115253014.375
+  },
+  "0.02": {
+   "0.05": 102471655.625,
+   "0.1": 106592249.375,
+   "0.2": 114833436.875,
+   "0.3": 123074624.375,
+   "0.4": 133538819.375,
+   "0.5": 144003014.375
+  }
+ },
+ "limits": {
+  "max_strong_share_D": 0.35423614167167106,
+  "max_review_share_D": 0.017707043695652125,
+  "max_stage2_share_C": 0.2505251890257236
+ },
+ "volumes": {
+  "stage 1 (lite)": 19850000000,
+  "stage 2 (lite)": 27510000000.0,
+  "stage 3 (strong)": 5250000000.0
+ },
+ "queue_fills_tier3": {
+  "lite": 49.728,
+  "strong": 5.5125
+ },
+ "throughput": {
+  "24h": {
+   "products_per_sec": 57.870370370370374,
+   "lite_tokens_per_sec": 548148.1481481481,
+   "max_hours_per_lite_queue_fill": 0.4826254826254826
+  },
+  "72h": {
+   "products_per_sec": 19.290123456790123,
+   "lite_tokens_per_sec": 182716.04938271604,
+   "max_hours_per_lite_queue_fill": 1.4478764478764479
+  },
+  "7d": {
+   "products_per_sec": 8.267195767195767,
+   "lite_tokens_per_sec": 78306.87830687831,
+   "max_hours_per_lite_queue_fill": 3.378378378378378
+  },
+  "14d": {
+   "products_per_sec": 4.133597883597884,
+   "lite_tokens_per_sec": 39153.439153439154,
+   "max_hours_per_lite_queue_fill": 6.756756756756756
+  }
+ },
+ "staffing": {
+  "15": {
+   "hours_50k": 208.33333333333334,
+   "reviewers_7d": 5.3146258503401365,
+   "hours_gold_43k": 179.16666666666666,
+   "won_per_productive_hour_at_500": 120000.0,
+   "won_per_paid_hour_at_70pct": 84000.0
+  },
+  "30": {
+   "hours_50k": 416.6666666666667,
+   "reviewers_7d": 10.629251700680273,
+   "hours_gold_43k": 358.3333333333333,
+   "won_per_productive_hour_at_500": 60000.0,
+   "won_per_paid_hour_at_70pct": 42000.0
+  },
+  "60": {
+   "hours_50k": 833.3333333333334,
+   "reviewers_7d": 21.258503401360546,
+   "hours_gold_43k": 716.6666666666666,
+   "won_per_productive_hour_at_500": 30000.0,
+   "won_per_paid_hour_at_70pct": 21000.0
+  },
+  "120": {
+   "hours_50k": 1666.6666666666667,
+   "reviewers_7d": 42.51700680272109,
+   "hours_gold_43k": 1433.3333333333333,
+   "won_per_productive_hour_at_500": 15000.0,
+   "won_per_paid_hour_at_70pct": 10500.0
+  }
+ },
+ "human_judgments": {
+  "gold": 43000,
+  "audit": 5000,
+  "review": 50000
+ },
+ "accuracy_illustration": {
+  "assumed": "P(correct|present)=0.95",
+  "missing_products_at_95": 250000,
+  "recall .95 no recovery": 0.9025,
+  "recall .95 recovery .5": 0.9275,
+  "recall .85 no recovery": 0.8075,
+  "recall .85 recovery .5": 0.8825000000000001,
+  "recall needed for 90% final, no recovery": 0.9473684210526316,
+  "recall needed for 90% final, recovery .5": 0.8888888888888891
+ },
+ "memory": {
+  "category_matrix_fp16_MB (10,000 x 768)": 15.36,
+  "category_matrix_fp32_MB": 30.72,
+  "product_vectors_fp16_GB (5M x 768)": 7.68,
+  "product_vectors_fp32_GB": 15.36,
+  "score_matrix_batch4096_fp16_MB": 81.92,
+  "score_matrix_batch4096_fp32_MB": 163.84,
+  "comparisons": 50000000000.0
+ },
+ "strong_on_everything_once": {
+  "llm": 35665875.0,
+  "total": 98802336.24999999
+ },
+ "full_taxonomy_in_cached_prompt": {
+  "tokens": 350000,
+  "won_per_product_cached_0.0125": 6.125000000000001
+ }
+}

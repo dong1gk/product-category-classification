@@ -1,0 +1,178 @@
+[
+ {
+  "encoder": "small",
+  "max_labels_per_category": 0,
+  "labels": 0,
+  "seed": 0,
+  "acc": 0.19755642990267136,
+  "recall@50": 0.5647131911368813
+ },
+ {
+  "encoder": "small",
+  "max_labels_per_category": 1,
+  "labels": 10373,
+  "seed": 0,
+  "acc": 0.19507144336301513,
+  "recall@50": 0.5464899565127356
+ },
+ {
+  "encoder": "small",
+  "max_labels_per_category": 1,
+  "labels": 10373,
+  "seed": 1,
+  "acc": 0.19662455995030026,
+  "recall@50": 0.5483536964174778
+ },
+ {
+  "encoder": "small",
+  "max_labels_per_category": 1,
+  "labels": 10373,
+  "seed": 2,
+  "acc": 0.1970387243735763,
+  "recall@50": 0.5466970387243736
+ },
+ {
+  "encoder": "small",
+  "max_labels_per_category": 2,
+  "labels": 20128,
+  "seed": 0,
+  "acc": 0.23835162559536135,
+  "recall@50": 0.6068544212052185
+ },
+ {
+  "encoder": "small",
+  "max_labels_per_category": 2,
+  "labels": 20128,
+  "seed": 1,
+  "acc": 0.2440463864154069,
+  "recall@50": 0.6089252433215987
+ },
+ {
+  "encoder": "small",
+  "max_labels_per_category": 2,
+  "labels": 20128,
+  "seed": 2,
+  "acc": 0.24321805756885484,
+  "recall@50": 0.6100641954856078
+ },
+ {
+  "encoder": "small",
+  "max_labels_per_category": 3,
+  "labels": 27691,
+  "seed": 0,
+  "acc": 0.25553944916131704,
+  "recall@50": 0.6258024435700973
+ },
+ {
+  "encoder": "small",
+  "max_labels_per_category": 3,
+  "labels": 27691,
+  "seed": 1,
+  "acc": 0.25636777800786914,
+  "recall@50": 0.6244564091944502
+ },
+ {
+  "encoder": "small",
+  "max_labels_per_category": 3,
+  "labels": 27691,
+  "seed": 2,
+  "acc": 0.25471112031476495,
+  "recall@50": 0.6246634914060882
+ },
+ {
+  "encoder": "small",
+  "max_labels_per_category": 4,
+  "labels": 31680,
+  "seed": 0,
+  "acc": 0.2529509215158418,
+  "recall@50": 0.6267343135224684
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 0,
+  "labels": 0,
+  "seed": 0,
+  "acc": 0.27976806792296544,
+  "recall@50": 0.7223027541934148
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 1,
+  "labels": 10373,
+  "seed": 0,
+  "acc": 0.25688548353696417,
+  "recall@50": 0.6840960861462
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 1,
+  "labels": 10373,
+  "seed": 1,
+  "acc": 0.25274383930420374,
+  "recall@50": 0.6864775315800373
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 1,
+  "labels": 10373,
+  "seed": 2,
+  "acc": 0.25771381238351626,
+  "recall@50": 0.6901014702837026
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 2,
+  "labels": 20128,
+  "seed": 0,
+  "acc": 0.3114516463035825,
+  "recall@50": 0.7438393042037689
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 2,
+  "labels": 20128,
+  "seed": 1,
+  "acc": 0.3121764340443156,
+  "recall@50": 0.7416649409815697
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 2,
+  "labels": 20128,
+  "seed": 2,
+  "acc": 0.31507558500724786,
+  "recall@50": 0.7421826465106647
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 3,
+  "labels": 27691,
+  "seed": 0,
+  "acc": 0.32418720231932074,
+  "recall@50": 0.7531580037274798
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 3,
+  "labels": 27691,
+  "seed": 1,
+  "acc": 0.32781114102298614,
+  "recall@50": 0.7558500724787741
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 3,
+  "labels": 27691,
+  "seed": 2,
+  "acc": 0.3235659556844067,
+  "recall@50": 0.755125284738041
+ },
+ {
+  "encoder": "base",
+  "max_labels_per_category": 4,
+  "labels": 31680,
+  "seed": 0,
+  "acc": 0.32294470904949263,
+  "recall@50": 0.7546075792089459
+ }
+]

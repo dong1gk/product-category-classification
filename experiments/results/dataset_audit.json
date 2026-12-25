@@ -1,0 +1,116 @@
+{
+ "union_categories": 10476,
+ "train_categories": 10441,
+ "test_categories": 6702,
+ "fit_categories": 10373,
+ "absent_from_fit": 103,
+ "test_products_absent_from_fit": 0.02101884448125906,
+ "test_only_categories": 35,
+ "fit_examples_per_category": {
+  "0": 103,
+  "1": 618,
+  "2": 2192,
+  "3": 3574,
+  "4": 3038,
+  "5": 951
+ },
+ "test_examples_per_category": {
+  "0": 3774,
+  "1": 4283,
+  "2": 1931,
+  "3": 443,
+  "4": 41,
+  "5": 4
+ },
+ "taxonomy_match": [
+  {
+   "version": "2024-07",
+   "official_total": 10281,
+   "official_leaves": 8251,
+   "labels_found": 10164,
+   "labels_missing": 312,
+   "official_not_in_labels": 117,
+   "labels_that_are_official_leaves": 8141,
+   "test_products_with_official_leaf_label": 0.7732449782563677
+  },
+  {
+   "version": "2024-10",
+   "official_total": 10365,
+   "official_leaves": 8326,
+   "labels_found": 10248,
+   "labels_missing": 228,
+   "official_not_in_labels": 117,
+   "labels_that_are_official_leaves": 8216,
+   "test_products_with_official_leaf_label": 0.7792503623938704
+  },
+  {
+   "version": "2025-03",
+   "official_total": 10595,
+   "official_leaves": 8516,
+   "labels_found": 10427,
+   "labels_missing": 49,
+   "official_not_in_labels": 168,
+   "labels_that_are_official_leaves": 8362,
+   "test_products_with_official_leaf_label": 0.7915717539863326
+  },
+  {
+   "version": "2025-09",
+   "official_total": 10710,
+   "official_leaves": 8610,
+   "labels_found": 10422,
+   "labels_missing": 54,
+   "official_not_in_labels": 288,
+   "labels_that_are_official_leaves": 8348,
+   "test_products_with_official_leaf_label": 0.7907434251397805
+  },
+  {
+   "version": "2025-12",
+   "official_total": 11764,
+   "official_leaves": 9483,
+   "labels_found": 10420,
+   "labels_missing": 56,
+   "official_not_in_labels": 1344,
+   "labels_that_are_official_leaves": 8181,
+   "test_products_with_official_leaf_label": 0.7749016359494719
+  },
+  {
+   "version": "2026-02",
+   "official_total": 12378,
+   "official_leaves": 10022,
+   "labels_found": 10312,
+   "labels_missing": 164,
+   "official_not_in_labels": 2066,
+   "labels_that_are_official_leaves": 8022,
+   "test_products_with_official_leaf_label": 0.7587492234417064
+  },
+  {
+   "version": "2026-05",
+   "official_total": 14606,
+   "official_leaves": 11942,
+   "labels_found": 10312,
+   "labels_missing": 164,
+   "official_not_in_labels": 4294,
+   "labels_that_are_official_leaves": 7724,
+   "test_products_with_official_leaf_label": 0.7312072892938497
+  },
+  {
+   "version": "2026-08",
+   "official_total": 14606,
+   "official_leaves": 11942,
+   "labels_found": 10312,
+   "labels_missing": 164,
+   "official_not_in_labels": 4294,
+   "labels_that_are_official_leaves": 7724,
+   "test_products_with_official_leaf_label": 0.7312072892938497
+  }
+ ],
+ "nonleaf_within_labels": 2069,
+ "test_products_nonleaf_within_labels": 0.20376889625181197,
+ "exact_title_dup": 0.0046593497618554565,
+ "exact_text_dup": 0.0017601987989231726,
+ "near_dup_title_cos>=.9": 0.011596603851729136,
+ "small_acc_all": 0.2981983847587492,
+ "small_acc_without_near_dups": 0.2939451078985963,
+ "small_acc_leaf_only": 0.34057217165149545,
+ "small_acc_nonleaf": 0.1326219512195122
+}

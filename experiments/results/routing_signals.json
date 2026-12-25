@@ -1,0 +1,296 @@
+{
+ "tuned_T": 18.935548233462015,
+ "rows": [
+  {
+   "temperature": "untuned T=1 (raw cosine as logit)",
+   "t": 1.0,
+   "split": "cal",
+   "signal": "max_prob",
+   "routing_area": 0.010318499999999996,
+   "auroc_small_correct": 0.7789578551778882,
+   "ece": 0.31015800427711415
+  },
+  {
+   "temperature": "untuned T=1 (raw cosine as logit)",
+   "t": 1.0,
+   "split": "cal",
+   "signal": "neg_entropy",
+   "routing_area": 0.0006728333333333304,
+   "auroc_small_correct": 0.5328292595051809,
+   "ece": null
+  },
+  {
+   "temperature": "untuned T=1 (raw cosine as logit)",
+   "t": 1.0,
+   "split": "cal",
+   "signal": "prob_margin",
+   "routing_area": 0.012219166666666665,
+   "auroc_small_correct": 0.7900797876068338,
+   "ece": null
+  },
+  {
+   "temperature": "untuned T=1 (raw cosine as logit)",
+   "t": 1.0,
+   "split": "cal",
+   "signal": "cosine_margin",
+   "routing_area": 0.011761833333333332,
+   "auroc_small_correct": 0.7783390326953199,
+   "ece": null
+  },
+  {
+   "temperature": "untuned T=1 (raw cosine as logit)",
+   "t": 1.0,
+   "split": "cal",
+   "signal": "raw_cosine",
+   "routing_area": 0.010190499999999996,
+   "auroc_small_correct": 0.7767182577032238,
+   "ece": null
+  },
+  {
+   "temperature": "untuned T=1 (raw cosine as logit)",
+   "t": 1.0,
+   "split": "test",
+   "signal": "max_prob",
+   "routing_area": 0.011988688868561371,
+   "auroc_small_correct": 0.7652295211632405,
+   "ece": 0.29802322277306875
+  },
+  {
+   "temperature": "untuned T=1 (raw cosine as logit)",
+   "t": 1.0,
+   "split": "test",
+   "signal": "neg_entropy",
+   "routing_area": 0.002701830003815302,
+   "auroc_small_correct": 0.5180775835218517,
+   "ece": null
+  },
+  {
+   "temperature": "untuned T=1 (raw cosine as logit)",
+   "t": 1.0,
+   "split": "test",
+   "signal": "prob_margin",
+   "routing_area": 0.013869796405466196,
+   "auroc_small_correct": 0.7840074403298253,
+   "ece": null
+  },
+  {
+   "temperature": "untuned T=1 (raw cosine as logit)",
+   "t": 1.0,
+   "split": "test",
+   "signal": "cosine_margin",
+   "routing_area": 0.013405855490751175,
+   "auroc_small_correct": 0.7736147226730271,
+   "ece": null
+  },
+  {
+   "temperature": "untuned T=1 (raw cosine as logit)",
+   "t": 1.0,
+   "split": "test",
+   "signal": "raw_cosine",
+   "routing_area": 0.012030328302709335,
+   "auroc_small_correct": 0.7649715122045178,
+   "ece": null
+  },
+  {
+   "temperature": "training scale T=20",
+   "t": 20.0,
+   "split": "cal",
+   "signal": "max_prob",
+   "routing_area": 0.012368611111111108,
+   "auroc_small_correct": 0.8192228482550712,
+   "ece": 0.025447396734108525
+  },
+  {
+   "temperature": "training scale T=20",
+   "t": 20.0,
+   "split": "cal",
+   "signal": "neg_entropy",
+   "routing_area": 0.010649388888888885,
+   "auroc_small_correct": 0.7849389405987522,
+   "ece": null
+  },
+  {
+   "temperature": "training scale T=20",
+   "t": 20.0,
+   "split": "cal",
+   "signal": "prob_margin",
+   "routing_area": 0.01314272222222222,
+   "auroc_small_correct": 0.8163540453702786,
+   "ece": null
+  },
+  {
+   "temperature": "training scale T=20",
+   "t": 20.0,
+   "split": "cal",
+   "signal": "cosine_margin",
+   "routing_area": 0.011761833333333332,
+   "auroc_small_correct": 0.7783390326953199,
+   "ece": null
+  },
+  {
+   "temperature": "training scale T=20",
+   "t": 20.0,
+   "split": "cal",
+   "signal": "raw_cosine",
+   "routing_area": 0.010190499999999996,
+   "auroc_small_correct": 0.7767182577032238,
+   "ece": null
+  },
+  {
+   "temperature": "training scale T=20",
+   "t": 20.0,
+   "split": "test",
+   "signal": "max_prob",
+   "routing_area": 0.013442102382320246,
+   "auroc_small_correct": 0.8123836103734303,
+   "ece": 0.023832776273418888
+  },
+  {
+   "temperature": "training scale T=20",
+   "t": 20.0,
+   "split": "test",
+   "signal": "neg_entropy",
+   "routing_area": 0.011464529441588597,
+   "auroc_small_correct": 0.7734457989082326,
+   "ece": null
+  },
+  {
+   "temperature": "training scale T=20",
+   "t": 20.0,
+   "split": "test",
+   "signal": "prob_margin",
+   "routing_area": 0.01441401437551076,
+   "auroc_small_correct": 0.8095727906462084,
+   "ece": null
+  },
+  {
+   "temperature": "training scale T=20",
+   "t": 20.0,
+   "split": "test",
+   "signal": "cosine_margin",
+   "routing_area": 0.013405855490751175,
+   "auroc_small_correct": 0.7736147226730271,
+   "ece": null
+  },
+  {
+   "temperature": "training scale T=20",
+   "t": 20.0,
+   "split": "test",
+   "signal": "raw_cosine",
+   "routing_area": 0.012030328302709335,
+   "auroc_small_correct": 0.7649715122045178,
+   "ece": null
+  },
+  {
+   "temperature": "tuned on calibration",
+   "t": 18.935548233462015,
+   "split": "cal",
+   "signal": "max_prob",
+   "routing_area": 0.0122875,
+   "auroc_small_correct": 0.8176565836326645,
+   "ece": 0.03509818407148123
+  },
+  {
+   "temperature": "tuned on calibration",
+   "t": 18.935548233462015,
+   "split": "cal",
+   "signal": "neg_entropy",
+   "routing_area": 0.010365055555555553,
+   "auroc_small_correct": 0.7784304024578467,
+   "ece": null
+  },
+  {
+   "temperature": "tuned on calibration",
+   "t": 18.935548233462015,
+   "split": "cal",
+   "signal": "prob_margin",
+   "routing_area": 0.013180499999999998,
+   "auroc_small_correct": 0.8170777354212017,
+   "ece": null
+  },
+  {
+   "temperature": "tuned on calibration",
+   "t": 18.935548233462015,
+   "split": "cal",
+   "signal": "cosine_margin",
+   "routing_area": 0.011761833333333332,
+   "auroc_small_correct": 0.7783390326953199,
+   "ece": null
+  },
+  {
+   "temperature": "tuned on calibration",
+   "t": 18.935548233462015,
+   "split": "cal",
+   "signal": "raw_cosine",
+   "routing_area": 0.010190499999999996,
+   "auroc_small_correct": 0.7767182577032238,
+   "ece": null
+  },
+  {
+   "temperature": "tuned on calibration",
+   "t": 18.935548233462015,
+   "split": "test",
+   "signal": "max_prob",
+   "routing_area": 0.013337971634668551,
+   "auroc_small_correct": 0.8101481816169962,
+   "ece": 0.023566478864515662
+  },
+  {
+   "temperature": "tuned on calibration",
+   "t": 18.935548233462015,
+   "split": "test",
+   "signal": "neg_entropy",
+   "routing_area": 0.011219066907023258,
+   "auroc_small_correct": 0.7661945253844137,
+   "ece": null
+  },
+  {
+   "temperature": "tuned on calibration",
+   "t": 18.935548233462015,
+   "split": "test",
+   "signal": "prob_margin",
+   "routing_area": 0.014429259297075744,
+   "auroc_small_correct": 0.8098656601422903,
+   "ece": null
+  },
+  {
+   "temperature": "tuned on calibration",
+   "t": 18.935548233462015,
+   "split": "test",
+   "signal": "cosine_margin",
+   "routing_area": 0.013405855490751175,
+   "auroc_small_correct": 0.7736147226730271,
+   "ece": null
+  },
+  {
+   "temperature": "tuned on calibration",
+   "t": 18.935548233462015,
+   "split": "test",
+   "signal": "raw_cosine",
+   "routing_area": 0.012030328302709335,
+   "auroc_small_correct": 0.7649715122045178,
+   "ece": null
+  }
+ ],
+ "paired_comparison": {
+  "neg_entropy minus max_prob": [
+   -0.002112104291902125,
+   -0.0028757598714297793,
+   -0.0012289885957265934
+  ],
+  "prob_margin minus max_prob": [
+   0.0010878846356963331,
+   3.2104389675463964e-05,
+   0.0020472908509329268
+  ],
+  "cosine_margin minus max_prob": [
+   7.160090459204903e-05,
+   -0.001891512035061517,
+   0.0018925956359385795
+  ],
+  "max_prob area ci": [
+   0.011533802440225222,
+   0.01521823008733432
+  ]
+ }
+}

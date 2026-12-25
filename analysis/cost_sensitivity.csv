@@ -1,0 +1,40 @@
+parameter,value,total_won,change_from_base,over_100M
+strong share,0.1,77842249,0,False
+strong share,0.2,86083437,8241188,False
+strong share,0.3,94324624,16482375,False
+strong share,0.4,104788819,26946570,True
+strong share,0.5,115253014,37410765,True
+human review share,0.001,51967249,-25875000,False
+human review share,0.005,63467249,-14375000,False
+human review share,0.01,77842249,0,False
+human review share,0.02,106592249,28750000,True
+won per human judgment,300,55302249,-22540000,False
+won per human judgment,500,77842249,0,False
+won per human judgment,1000,134192249,56350000,True
+image tokens x,0.5,74233032,-3609218,False
+image tokens x,1,77842249,0,False
+image tokens x,2,85060684,7218435,False
+candidates K1 (K2 = 2 x K1),20,74735956,-3106294,False
+candidates K1 (K2 = 2 x K1),50,77842249,0,False
+candidates K1 (K2 = 2 x K1),100,83019406,5177156,False
+exchange rate,1260,75808024,-2034225,False
+exchange rate,1400,77842249,0,False
+exchange rate,1540,79876474,2034225,False
+retry rate,0.0,76887218,-955032,False
+retry rate,0.05,77842249,0,False
+retry rate,0.15,79752313,1910064,False
+share needing stage 2 (recovery),0.1,73396234,-4446015,False
+share needing stage 2 (recovery),0.2,75619242,-2223008,False
+share needing stage 2 (recovery),0.3,77842249,0,False
+share needing stage 2 (recovery),0.5,82288264,4446015,False
+tokens per candidate,25,76363062,-1479188,False
+tokens per candidate,35,77842249,0,False
+tokens per candidate,60,81540218,3697969,False
+strong model output tokens,150,76732859,-1109391,False
+strong model output tokens,500,77842249,0,False
+strong model output tokens,2000,82596781,4754531,False
+detail images,5,76954737,-887512,False
+detail images,10,77842249,0,False
+detail images,20,79617274,1775025,False
+strong model price,2026 price,73721656,-4120594,False
+strong model price,2027 price,77842249,0,False

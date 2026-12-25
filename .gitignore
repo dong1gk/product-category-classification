@@ -1,0 +1,7 @@
+cache/
+taxonomy/
+__pycache__/
+.DS_Store
+*.npz
+*.parquet
+*.safetensors

@@ -1,0 +1,147 @@
+{
+ "first_recall@50": 0.7223027541934148,
+ "missing_n": 2682,
+ "rows": [
+  {
+   "second_search": "same encoder, next 50 (K=100)",
+   "avg_added": 50.0,
+   "recovered_of_missing": 0.18419090231170768,
+   "ci": [
+    0.1703952274422073,
+    0.19836875466070097
+   ],
+   "recall_after": 0.7734520604680059
+  },
+  {
+   "second_search": "second encoder (small), top 50",
+   "avg_added": 35.86838180462342,
+   "recovered_of_missing": 0.12639821029082773,
+   "ci": [
+    0.11371178225205071,
+    0.1398303504847129
+   ],
+   "recall_after": 0.7574031890660592
+  },
+  {
+   "second_search": "title-only query, top 50",
+   "avg_added": 26.055182699478003,
+   "recovered_of_missing": 0.0738255033557047,
+   "ci": [
+    0.06413124533929904,
+    0.08390193885160328
+   ],
+   "recall_after": 0.7428038931455788
+  },
+  {
+   "second_search": "keyword (names only), top 50",
+   "avg_added": 45.76025354213274,
+   "recovered_of_missing": 0.06748695003728561,
+   "ci": [
+    0.05852908277404922,
+    0.07718120805369127
+   ],
+   "recall_after": 0.7410436943466556
+  },
+  {
+   "second_search": "top-3 level-2 branches, 50 more inside",
+   "avg_added": 49.75316927665921,
+   "recovered_of_missing": 0.17710663683818045,
+   "ci": [
+    0.16256524981357195,
+    0.1916573452647278
+   ],
+   "recall_after": 0.7714847794574446
+  },
+  {
+   "second_search": "top-3 level-3 branches, 50 more inside",
+   "avg_added": 42.91834451901566,
+   "recovered_of_missing": 0.14541387024608501,
+   "ci": [
+    0.13236390753169278,
+    0.15884601043997018
+   ],
+   "recall_after": 0.7626837854628288
+  },
+  {
+   "second_search": "second encoder + keyword",
+   "avg_added": 79.98583146905294,
+   "recovered_of_missing": 0.16778523489932887,
+   "ci": [
+    0.1543530947054437,
+    0.1830723340790455
+   ],
+   "recall_after": 0.7688962518119693
+  },
+  {
+   "second_search": "next 50 + second encoder + keyword",
+   "avg_added": 122.79530201342281,
+   "recovered_of_missing": 0.2807606263982103,
+   "ci": [
+    0.26360924683072334,
+    0.29828486204325133
+   ],
+   "recall_after": 0.8002692068751295
+  }
+ ],
+ "right_branch_among_top_k": {
+  "level1": {
+   "1": {
+    "all": 0.6648374404638642,
+    "when_leaf_missing": 0.3888888888888889
+   },
+   "3": {
+    "all": 0.8886933112445641,
+    "when_leaf_missing": 0.6841909023117076
+   },
+   "5": {
+    "all": 0.9392213708842411,
+    "when_leaf_missing": 0.7971662938105891
+   }
+  },
+  "level2": {
+   "1": {
+    "all": 0.5793124870573618,
+    "when_leaf_missing": 0.2692020879940343
+   },
+   "3": {
+    "all": 0.7881548974943052,
+    "when_leaf_missing": 0.46122296793437734
+   },
+   "5": {
+    "all": 0.8521433008904535,
+    "when_leaf_missing": 0.5563012677106637
+   }
+  },
+  "level3": {
+   "1": {
+    "all": 0.42265479395319944,
+    "when_leaf_missing": 0.11782252050708426
+   },
+   "3": {
+    "all": 0.6342928142472561,
+    "when_leaf_missing": 0.22483221476510068
+   },
+   "5": {
+    "all": 0.7162973700559122,
+    "when_leaf_missing": 0.27628635346756153
+   }
+  }
+ },
+ "branch_sizes": {
+  "level1": {
+   "branches": 25,
+   "median_leaves": 261.0,
+   "max_leaves": 1702
+  },
+  "level2": {
+   "branches": 234,
+   "median_leaves": 7.0,
+   "max_leaves": 1097
+  },
+  "level3": {
+   "branches": 1699,
+   "median_leaves": 1.0,
+   "max_leaves": 479
+  }
+ }
+}
