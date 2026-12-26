@@ -1,0 +1,147 @@
+{
+ "assumptions": {
+  "classifier": 0.5,
+  "upfront": 12000000,
+  "fixed_month": 300000,
+  "e_stage1": 0.2,
+  "e_stage2": 0.1,
+  "e_stage3": 0.03,
+  "margin": 0.005,
+  "disagree": 0.1,
+  "target": 0.98,
+  "rollout_audits": 3,
+  "audit_n": 1000,
+  "months": 12
+ },
+ "per_product": {
+  "D": 3.4879425000000004,
+  "E": 1.4955574999999999,
+  "saving": 1.9923850000000005,
+  "fallback": 4.9777875
+ },
+ "investment": {
+  "upfront": 12000000,
+  "approval": 4875053.900800001,
+  "total": 16875053.9008
+ },
+ "volume": {
+  "100000": {
+   "net_month": -100761.49999999994,
+   "payback_upfront_only": null,
+   "payback_total": null
+  },
+  "500000": {
+   "net_month": 696192.5000000002,
+   "payback_upfront_only": 17.236612000272906,
+   "payback_total": 24.239063047648454
+  },
+  "1000000": {
+   "net_month": 1692385.0000000005,
+   "payback_upfront_only": 7.09058518008609,
+   "payback_total": 9.971167258513871
+  }
+ },
+ "min_volume_12m": {
+  "upfront_only": 652485,
+  "total": 856388
+ },
+ "review_1M": {
+  "0.000": {
+   "net_month": 1692385.0000000005,
+   "payback_upfront_only": 7.09058518008609,
+   "payback_total": 9.971167258513871
+  },
+  "0.001": {
+   "net_month": 1192385.0000000005,
+   "payback_upfront_only": 10.063863601101989,
+   "payback_total": 14.152353393241272
+  },
+  "0.002": {
+   "net_month": 692385.0000000005,
+   "payback_upfront_only": 17.331397993890672,
+   "payback_total": 24.37235627692684
+  },
+  "0.003": {
+   "net_month": 192385.00000000052,
+   "payback_upfront_only": 62.37492528003725,
+   "payback_total": 87.71501884658343
+  }
+ },
+ "review_rise_that_removes_saving_1M": 0.003384770000000001,
+ "direct_share": {
+  "0.9": {
+   "E": 0.9977787499999999,
+   "saving": 2.4901637500000007,
+   "payback_total_500k": 17.85565287748217,
+   "payback_total_1M": 7.704927953811672
+  },
+  "0.8": {
+   "E": 1.4955574999999999,
+   "saving": 1.9923850000000005,
+   "payback_total_500k": 24.239063047648454,
+   "payback_total_1M": 9.971167258513871
+  },
+  "0.7": {
+   "E": 1.9933362500000003,
+   "saving": 1.4946062500000001,
+   "payback_total_500k": 37.726215082445485,
+   "payback_total_1M": 14.126038517545005
+  },
+  "0.6": {
+   "E": 2.4911149999999997,
+   "saving": 0.9968275000000006,
+   "payback_total_500k": 85.0498208959811,
+   "payback_total_1M": 24.216974646953492
+  }
+ },
+ "min_direct_share_12m_1M": 0.7425185369470539,
+ "gate": {
+  "0.05": {
+   "products": 15697.925120000002,
+   "labels": 784.8962560000001,
+   "cost": 843763.4752000001,
+   "cost_if_all_labelled": 16875269.504
+  },
+  "0.10": {
+   "products": 31395.850240000003,
+   "labels": 3139.5850240000004,
+   "cost": 3375053.9008000004,
+   "cost_if_all_labelled": 33750539.008
+  },
+  "0.20": {
+   "products": 62791.70048000001,
+   "labels": 12558.340096000002,
+   "cost": 13500215.603200002,
+   "cost_if_all_labelled": 67501078.016
+  }
+ },
+ "saving_per_allowed_error_1M": 338.4770000000001,
+ "audit": {
+  "auto_accepted_max": {
+   "stage 1": 3500000.0,
+   "stage 2": 999999.9999999999,
+   "stage 3": 450000.00000000006
+  },
+  "expected_of_random_5000": {
+   "stage 1": 3535.3535353535353,
+   "stage 2": 1010.1010101010099,
+   "stage 3": 454.5454545454546
+  },
+  "stage3_lower_if_99pct": 0.9759116945541249,
+  "top_up_stage3": 545,
+  "top_up_cost": 272500
+ },
+ "wilson": {
+  "99/100": 0.9455124752390653,
+  "990/1000": 0.9816903346946079,
+  "30/200": [
+   0.107135265876273,
+   0.20605693826655164
+  ]
+ },
+ "rollout_1000": {
+  "min_correct_to_expand": 989,
+  "max_correct_that_forces_rollback": 971
+ },
+ "doubling_60k_human_labels": 30000000
+}
